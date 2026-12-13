@@ -1,0 +1,394 @@
+@font-face
+{
+    font-family: Arimo;
+    src: url('../assets/Arimo.ttf') format('truetype');
+    font-weight: 400 700;
+    font-display: swap;
+}
+
+:root
+{
+    --ink: #202124;
+    --muted: #5f6368;
+    --surface: #f5f6f8;
+    --accent: #2457d6;
+}
+
+body
+{
+    font-family: Arimo, Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.4;
+    color: var(--ink);
+    overflow-wrap: anywhere;
+}
+
+/* Поля по 280px; при сужении окна сохраняем удобную ширину контента.
+   На телефонах остаются поля по 16px. Собственных медиазапросов нет. */
+.container.page-container
+{
+    width: clamp(min(calc(100% - 32px), 720px), calc(100% - 560px), 1360px);
+    max-width: none;
+    padding-inline: 0;
+}
+
+h1,
+h2,
+p
+{
+    margin: 0;
+}
+
+h1
+{
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+h2
+{
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+a
+{
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover
+{
+    text-decoration: underline;
+}
+
+a:focus-visible,
+button:focus-visible
+{
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+header
+{
+    margin-bottom: 48px;
+}
+
+.navbar
+{
+    min-height: 110px;
+}
+
+.nav-link
+{
+    padding: 0!important;
+    border-radius: 15px;
+    color: var(--ink);
+}
+
+.nav-link img
+{
+    background: var(--accent);
+    border-radius: 15px;
+}
+
+.navbar-collapse
+{
+    padding-block: 12px;
+}
+
+.intro
+{
+    margin-bottom: 48px;
+}
+
+.intro p,
+.secondary
+{
+    color: var(--muted);
+}
+
+.course-layout
+{
+    --bs-gutter-x: 20px;
+}
+
+.contents,
+.lesson,
+footer
+{
+    background: var(--surface);
+}
+
+.contents h2
+{
+    font-size: 24px;
+}
+
+.contents a:hover
+{
+    color: var(--accent);
+}
+
+.lesson
+{
+    padding: 32px;
+    scroll-margin-top: 24px;
+    min-width: 0;
+}
+
+.code-input
+{
+    min-height: 123px;
+    resize: none;
+    border: 0;
+    border-radius: 15px;
+    padding: 24px;
+    font-family: "Roboto Mono", monospace;
+    font-size: 18px;
+    line-height: 1.4;
+    color: var(--ink);
+}
+
+.materials
+{
+    color: var(--accent);
+    font-size: 18px;
+}
+
+.btn-primary
+{
+    --bs-btn-bg: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-bg: #1b43a6;
+    --bs-btn-hover-border-color: #1b43a6;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 10px 16px;
+}
+
+.check-button
+{
+    width: 210px;
+    max-width: 100%;
+    min-height: 50px;
+}
+
+footer
+{
+    margin-top: 48px;
+    padding-bottom: 10px;
+}
+
+.footer-title
+{
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+footer nav
+{
+    font-size: 18px;
+    color: var(--muted);
+}
+
+/* Состояния Input из Figma: 194:3684 и 194:3686. */
+.code-input:focus{border:5px solid #2457d6;box-shadow:none;outline:none}
+
+.code-input[aria-invalid="true"],
+.code-input[aria-invalid="true"]:focus
+{
+    border: 5px solid #df4242;
+    box-shadow: none;
+}
+
+a[aria-disabled="true"]
+{
+    cursor: default;
+    text-decoration: none;
+}
+
+/* Размеры и состояния компонентов из прототипа. */
+.navbar-nav{gap:20px}
+
+.nav-link
+{
+    width: 50px;
+    height: 50px;
+    background: var(--accent);
+    overflow: hidden;
+    transition: width 200ms ease-out;
+    flex-shrink: 0;
+}
+
+.nav-link img
+{
+    flex-shrink: 0;
+}
+
+.navigation-label
+{
+    font: 24px Arial, sans-serif;
+    color: #fff;
+    text-align: center;
+    white-space: nowrap;
+    flex: 1;
+    opacity: 0;
+    transition: opacity 200ms ease-out;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible
+{
+    width: 300px;
+    max-width: 100%;
+    gap: 20px;
+    text-decoration: none;
+}
+
+.nav-link:active
+{
+    background-color: #1b43a6;
+}
+
+.nav-link:hover .navigation-label,
+.nav-link:focus-visible .navigation-label
+{
+    opacity: 1;
+}
+
+.navbar-collapse:not(.show) .navbar-nav
+{
+    align-items: flex-end;
+}
+
+.navbar-collapse.show .nav-link
+{
+    width: 300px;
+    max-width: 100%;
+    gap: 20px;
+}
+
+.navbar-collapse.show .navigation-label
+{
+    opacity: 1;
+}
+
+.lesson > *
+{
+    max-width: 896px;
+}
+
+.code-input:hover
+{
+    border: 5px solid #2457d6;
+    box-shadow: none;
+}
+
+.code-input[aria-invalid="true"]:hover
+{
+    border-color: #df4242;
+}
+
+.check-button
+{
+    line-height: 28px;
+    padding-block: 10px;
+    border: 0;
+}
+
+footer nav
+{
+    --bs-gutter-x: 20px;
+    align-items: center;
+    min-height: 42px;
+    padding-block: 8.5px;
+}
+
+footer
+{
+    padding-bottom: 0;
+}
+
+/* Окно успеха: размеры, отступы и иконки из Figma. */
+.success-dialog
+{
+    --bs-modal-width: 480px;
+}
+
+.success-content
+{
+    padding: 16px;
+    border: 0;
+    border-radius: 15px;
+    background: #fff;
+    gap: 16px;
+}
+
+.success-close
+{
+    align-self: flex-end;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.success-body
+{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 16px;
+}
+
+.success-icon
+{
+    position: relative;
+    width: 95px;
+    height: 95px;
+}
+
+.success-check
+{
+    position: absolute;
+    left: 18.5%;
+    top: 28.72%;
+}
+
+.success-body h2
+{
+    font-size: 32px;
+    line-height: 1.4;
+    color: #000;
+}
+
+.success-body p
+{
+    font-size: 20px;
+    line-height: 1.4;
+    color: var(--muted);
+}
+
+/* Нажатие из Figma: Click (21:641), Ease Out, 200 мс. */
+.check-button
+{
+    --bs-btn-active-bg: #2e406c;
+    --bs-btn-active-border-color: #2e406c;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-shadow: none;
+    transition: background-color 200ms ease-out, border-color 200ms ease-out;
+}
+
+.check-button:active
+{
+    background-color: #2e406c;
+    border-color: #2e406c;
+    color: #fff;
+}

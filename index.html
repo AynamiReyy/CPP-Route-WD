@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Код по шагам — Главная</title>
+    <link rel="stylesheet" href="css/styles_grid.css">
+</head>
+<body>
+    <header class="header container">
+        <a class="logo" href="index.html" aria-label="Код по шагам — главная">
+            <img src="assets/logo.svg" alt="" width="95" height="95">
+        </a>
+        <nav class="navigation" aria-label="Основная навигация">
+            <a class="navigation__link" href="index.html" aria-label="Главная" aria-current="page">
+                <img src="assets/home.svg" alt="" width="50" height="50">
+                <span class="navigation__label" aria-hidden="true">Главная</span>
+            </a>
+            <a class="navigation__link" href="cpp-basics.html" aria-label="Маршрут">
+                <img src="assets/route.svg" alt="" width="50" height="50">
+                <span class="navigation__label" aria-hidden="true">Маршрут</span>
+            </a>
+            <a class="navigation__link" href="#materials-title" aria-label="Библиотека">
+                <img src="assets/library.svg" alt="" width="50" height="50">
+                <span class="navigation__label" aria-hidden="true">Библиотека</span>
+            </a>
+            <a class="navigation__link" href="projects.html" aria-label="Проекты">
+                <img src="assets/projects.svg" alt="" width="50" height="50">
+                <span class="navigation__label" aria-hidden="true">Проекты</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="section container">
+                <h1 id="hero-title">Изучай C++ шаг за шагом</h1>
+                <p class="hero__description">
+                    Понятный маршрут, книги и открытые материалы. Изучай тему, практикуйся и переходи к следующему шагу.
+                </p>
+                <a class="button" href="cpp-basics.html">Начать обучение</a>
+            </div>
+        </section>
+
+        <section class="section container" aria-labelledby="audience-title">
+            <h2 id="audience-title">Начать можно с нуля</h2>
+            <div class="cards">
+                <article class="card">
+                    <div class="card__image"><img src="assets/card-cpp.png" alt="" width="84" height="95"></div>
+                    <h3>Первый язык</h3>
+                    <p>Разберись в базовых понятиях без спешки.</p>
+                    <p class="card__details">Подробнее →</p>
+                </article>
+                <article class="card">
+                    <div class="card__image"><img src="assets/card-cpp.png" alt="" width="84" height="95"></div>
+                    <h3>Самостоятельное обучение</h3>
+                    <p>Знай, что читать и что практиковать.</p>
+                    <p class="card__details">Подробнее →</p>
+                </article>
+                <article class="card">
+                    <div class="card__image"><img src="assets/card-cpp.png" alt="" width="84" height="95"></div>
+                    <h3>Практика после темы</h3>
+                    <p>Закрепляй знания небольшими заданиями.</p>
+                    <p class="card__details">Подробнее →</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section container" aria-labelledby="route-title">
+            <h2 id="route-title">Твой первый маршрут: основы C++</h2>
+            <p>Подготовка среды → 5 тем → 2 небольших проекта</p>
+            <a class="button" href="cpp-basics.html">Открыть маршрут</a>
+        </section>
+
+        <section class="section container" aria-labelledby="materials-title">
+            <h2 id="materials-title">Материалы рядом с каждой темой</h2>
+            <div class="cards">
+                <article class="card">
+                    <div class="card__image"><img src="assets/card-cpp.png" alt="" width="84" height="95"></div>
+                    <h3>Книги</h3>
+                    <p>Объяснения и упражнения для последовательного изучения.</p>
+                    <p class="card__details">Подробнее →</p>
+                </article>
+                <article class="card" tabindex="0">
+                    <div class="card__image"><img src="assets/card-cpp.png" alt="" width="84" height="95"></div>
+                    <h3>Открытые уроки</h3>
+                    <p>LearnCpp: доступные статьи с примерами.</p>
+                    <a class="card__details" href="https://www.learncpp.com/" target="_blank" rel="noopener noreferrer" aria-label="Открытые уроки — открыть в новой вкладке">Подробнее →</a>
+                </article>
+                <article class="card" tabindex="0">
+                    <div class="card__image"><img src="assets/card-cpp.png" alt="" width="84" height="95"></div>
+                    <h3>Справочник</h3>
+                    <p>cppreference: детали языка и стандартной библиотеки.</p>
+                    <a class="card__details" href="https://en.cppreference.com/cpp" target="_blank" rel="noopener noreferrer" aria-label="Справочник — открыть в новой вкладке">Подробнее →</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="section container" aria-labelledby="projects-title">
+            <h2 id="projects-title">Собери первую программу</h2>
+            <div class="cards cards--projects">
+                <article class="card card--project">
+                    <div class="card__image"><img src="assets/card-cpp.png" alt="" width="84" height="95"></div>
+                    <h3>Консольный калькулятор</h3>
+                    <p>Операции, условия и функции.</p>
+                    <p class="card__details">Подробнее →</p>
+                </article>
+                <article class="card card--project">
+                    <div class="card__image"><img src="assets/card-cpp.png" alt="" width="84" height="95"></div>
+                    <h3>Счётчик символов</h3>
+                    <p>Строки, ввод и циклы.</p>
+                    <p class="card__details">Подробнее →</p>
+                </article>
+            </div>
+            <a class="button button--wide" href="projects.html">Посмотреть проекты</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="section container">
+            <p class="footer__title">Код по шагам</p>
+            <nav class="footer__navigation" aria-label="Навигация в подвале">
+                <a href="index.html" aria-current="page">Навигатор начинающего разработчика</a>
+                <a href="cpp-basics.html">Маршруты</a>
+                <a href="#materials-title">Библиотека</a>
+                <a href="projects.html">Проекты</a>
+            </nav>
+        </div>
+    </footer>
+    <script src="js/script_grid.js" defer></script>
+</body>
+</html>

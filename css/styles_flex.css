@@ -1,0 +1,414 @@
+:root {
+  font-family: Arimo, Arial, sans-serif;
+  color: #202124;
+  --blue: #2457d6;
+  --ink: #18263c;
+  --muted: #596a80;
+  --surface: #f5f6f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body, h1, h2, h3, p, ul {
+  margin: 0;
+}
+
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+.wrap {
+    width: calc(100% - 2 * clamp(16px, 14.5833vw, 280px));
+    margin-inline: auto;
+}
+
+header {
+  display: flex;
+  min-height: 110px;
+  align-items: center;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding-block: 7.5px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+header .nav-item {
+  border-radius: 15px;
+  background: var(--blue);
+  overflow: hidden;
+}
+
+header img {
+  display: block;
+}
+
+main {
+  padding-block: 48px;
+}
+
+h1 {
+  font-size: 32px;
+  line-height: 1.4;
+}
+
+.intro {
+  font-size: 20px;
+  line-height: 1.4;
+  margin-top: 24px;
+  color: #5f6368;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px 20px;
+  padding: 0;
+  margin-top: 48px;
+  list-style: none;
+  align-items: flex-start;
+}
+
+.cards li {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: max(290px, calc((100% - 40px) / 3));
+  min-width: 0;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.card-summary {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 200px;
+  flex-direction: column;
+  gap: 0;
+  text-align: left;
+  background: var(--surface);
+  border: 0;
+  border-radius: 15px;
+  padding: 24px;
+  color: var(--muted);
+  font-size: 17px;
+}
+
+.card-image {
+  height: 0;
+  margin-bottom: 0;
+  opacity: 0;
+  overflow: clip;
+  transition: height 200ms ease-out, margin-bottom 200ms ease-out,
+              opacity 200ms ease-out;
+}
+
+.card-image img {
+  display: block;
+  object-fit: contain;
+}
+
+.card:is(:hover, :focus-within) .card-image {
+  height: 95px;
+  margin-bottom: 16px;
+  opacity: 1;
+}
+
+.card-summary > strong + span {
+  margin-top: 16px;
+}
+
+.cards strong {
+  font-size: 26px;
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+footer {
+  background: var(--surface);
+}
+
+footer h2 {
+  font-size: 24px;
+  line-height: 1.4;
+}
+
+footer nav {
+  margin-top: 24px;
+  padding-block: 8px;
+}
+
+footer nav > * {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 180px;
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #5f6368;
+  text-decoration: none;
+}
+
+dialog {
+  width: min(880px, calc(100% - 24px));
+  max-height: calc(100dvh - 32px);
+  color: var(--ink);
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+}
+
+.modal-content:focus {
+  outline: none;
+}
+
+dialog::backdrop {
+  background: rgb(15 23 42 / 52%);
+}
+
+.modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: clamp(20px,5vw,48px);
+}
+
+.eyebrow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.eyebrow, .tag {
+  color: var(--blue);
+  font-size: 16px;
+}
+
+.eyebrow button {
+  background: none;
+  border: 0;
+  padding: 0;
+  display: flex;
+  width: 40px;
+  height: 40px;
+  color: #df4242;
+}
+
+dialog h2 {
+  font-size: 38px;
+}
+
+dialog h3 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.about img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+.about section {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 240px;
+}
+
+dialog p, dialog li {
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.about p {
+  color: var(--muted);
+}
+
+dialog ul {
+  padding-left: 23px;
+}
+
+dialog li {
+  padding-block: 11px;
+}
+
+dialog li::marker {
+  color: var(--blue);
+}
+
+.topics {
+  background: #f3f6fb;
+  padding: 24px;
+  border-radius: 14px;
+}
+
+.topics b, .url {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.topics p {
+  margin-top: 22px;
+}
+
+.github {
+  align-self: flex-start;
+  width: min(210px,100%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  border-radius: 15px;
+  background: var(--blue);
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+}
+
+.github:hover, .github:focus-visible {
+  background: #1b43a6;
+}
+
+.url {
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+header nav {
+  gap: clamp(4px, 2vw, 20px);
+  flex-wrap: nowrap;
+  max-width: 100%;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 480px;
+  justify-content: flex-end;
+}
+
+header nav .nav-item {
+  display: flex;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+}
+
+header nav .nav-label {
+  width: 0;
+  overflow: hidden;
+  text-align: center;
+  font-size: clamp(16px, 4vw, 24px);
+}
+
+header nav .nav-item:is(:hover, :focus-visible) .nav-label {
+  width: clamp(0px, calc(100vw - 280px), 250px);
+}
+
+.card {
+  background: var(--surface);
+  border-radius: 15px;
+}
+
+.card:is(:hover, :focus-within) .card-summary {
+  min-height: auto;
+  padding-bottom: 0;
+}
+
+.card-details {
+  display: none;
+  flex-grow: 1;
+  justify-content: space-between;
+}
+
+.card:is(:hover, :focus-within) .card-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 16px 24px 24px;
+}
+
+.card-details small {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.card-details a, .more {
+  background: transparent;
+  border: 0;
+  padding: 4px 0;
+  color: var(--blue);
+  font: bold 16px/1.4 Arimo, Arial, sans-serif;
+  text-decoration: none;
+}
+
+.card-details :is(a, button):is(:hover, :focus-visible) {
+  color: #1b43a6;
+}
+
+.eyebrow button:hover {
+  color: #7c7979;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  min-height: 200px;
+}
+
+.card:is(:hover, :focus-within) .card-body {
+  min-height: 310px;
+}
+
+.close-icon {
+  width: 40px;
+  height: 40px;
+}
+
+.github:active {
+  background: #2e406c;
+}
+
+header .nav-label {
+  text-indent: clamp(0px, calc(100vw - 480px), 20px);
+  white-space: nowrap;
+}
+
+header nav .nav-item:active {
+  background-color: #1b43a6;
+}
+
+.card-details :is(a, button):active {
+  color: #24364b;
+}
+
+.eyebrow button:active {
+  color: var(--blue);
+}
+
+.github[aria-disabled="true"] {
+  background: #555;
+}
