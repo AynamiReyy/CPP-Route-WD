@@ -24,7 +24,7 @@
 
 Откройте `index.html`, нужен интернет
 
-Ссылки на сайте - [LearnCpp](https://learncpp.com) <img src="./assets/emoji/CPP.gif" width="32" alt="CPP"><br> [cppreference](https://cppreference.com) <img src="./assets/emoji/CPP.gif" width="32" alt="CPP"><br>
+Ссылки на сайте - <br>[LearnCpp](https://learncpp.com) <img src="./assets/emoji/CPP.gif" width="32" alt="CPP"><br> [cppreference](https://cppreference.com) <img src="./assets/emoji/CPP.gif" width="32" alt="CPP"><br>
     [github/AynamiReyy](https://github.com/AynamiReyy) <img src="./assets/emoji/aynami.gif" width="32" alt="Rei">
 
 [Отчёт об использовании ИИ](AI-REPORT.md)
