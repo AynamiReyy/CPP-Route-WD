@@ -4,7 +4,7 @@
 
 «Код по шагам» — сайт для тех, кто начинает изучать C++. В курсе пять тем с заданиями, от переменных до функций. Для самостоятельной практики есть шесть проектов с исходным кодом
 
-[Сайт](https://aynamireyy.github.io/CPP-Route-WD/) <img src="./assets/emoji/www.gif" width="32" alt="www"> 
+[Сайт](https://aynamireyy.github.io/CPP-Route-WD/) <img src="./assets/emoji/www.gif" width="32" alt="www"><br>
 [Figma](https://www.figma.com/design/uSpBtpm6BOuOgAvw0LPMSD/Untitled?node-id=0-1&t=WP8yJ22r6auUZ302-1) <img src="./assets/emoji/Figma.gif" width="32" alt="Figma">
 
 ## Страницы
@@ -24,6 +24,7 @@
 
 Откройте `index.html`, нужен интернет
 
-Ссылки на сайте - [LearnCpp](https://learncpp.com) <img src="./assets/emoji/CPP.gif" width="32" alt="CPP"> , [cppreference](https://cppreference.com) <img src="./assets/emoji/CPP.gif" width="32" alt="CPP"> и [github/AynamiReyy](https://github.com/AynamiReyy) <img src="./assets/emoji/aynami.gif" width="32" alt="Rei">
+Ссылки на сайте - [LearnCpp](https://learncpp.com) <img src="./assets/emoji/CPP.gif" width="32" alt="CPP"><br> [cppreference](https://cppreference.com) <img src="./assets/emoji/CPP.gif" width="32" alt="CPP"><br>
+    [github/AynamiReyy](https://github.com/AynamiReyy) <img src="./assets/emoji/aynami.gif" width="32" alt="Rei">
 
 [Отчёт об использовании ИИ](AI-REPORT.md)
