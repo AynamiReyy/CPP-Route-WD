@@ -1,1 +1,29 @@
-# CPP-Route-WD
+# CPP-Route
+
+Фоминых Александр Владимирович · 3-МД-15 · 2026
+
+«Код по шагам» — сайт для тех, кто начинает изучать C++. В курсе пять тем с заданиями, от переменных до функций. Для самостоятельной практики есть шесть проектов с исходным кодом
+
+[Сайт](https://aynamireyy.github.io/CPP-Route-WD/)
+[Figma](https://www.figma.com/design/uSpBtpm6BOuOgAvw0LPMSD/Untitled?node-id=0-1&t=WP8yJ22r6auUZ302-1)
+
+## Страницы
+
+| Страница | Файл | Вёрстка |
+| --- | --- | --- |
+| Главная | [index.html](index.html) | CSS Grid |
+| Основы C++ | [cpp-basics.html](cpp-basics.html) | Bootstrap |
+| Проекты | [projects.html](projects.html) | Flexbox |
+
+## Интерактивность
+
+- **Проекты.** Кнопка «Подробнее» открывает описание проекта и ссылку на исходный код. [script_flex.js](js/script_flex.js)
+- **Основы C++.** По кнопке «Проверить» скрипт сравнивает ответ с образцом. При совпадении появляется окно «Тема изучена». [script_bootstrap.js](js/script_bootstrap.js)
+
+## Локальный запуск
+
+Откройте `index.html`, нужен интернет
+
+Ссылки на сайте - [LearnCpp](https://learncpp.com), [cppreference](https://cppreference.com) и [github/AynamiReyy](https://github.com) ![Rei](./assets/emoji/aynami.gif)
+
+[Отчёт об использовании ИИ](AI-REPORT.md)
