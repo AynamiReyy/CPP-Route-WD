@@ -24,6 +24,6 @@
 
 Откройте `index.html`, нужен интернет
 
-Ссылки на сайте - [LearnCpp](https://learncpp.com), [cppreference](https://cppreference.com) и [github/AynamiReyy](https://github.com) ![Rei](./assets/emoji/aynami.gif)
+Ссылки на сайте - [LearnCpp](https://learncpp.com), [cppreference](https://cppreference.com) и <a href="https://github.com">github/AynamiReyy <img src="./assets/emoji/aynami.gif" width="22" height="22" /></a>
 
 [Отчёт об использовании ИИ](AI-REPORT.md)
